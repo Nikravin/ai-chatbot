@@ -1,0 +1,5 @@
+fastapi==0.116.1
+uvicorn[standard]==0.32.1
+ollama==0.5.2
+pydantic==2.10.5
+python-multipart==0.0.18
